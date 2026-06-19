@@ -1,0 +1,16 @@
+{
+  "name": "JS Quiz Lab",
+  "short_name": "JS Quiz",
+  "description": "Test your JavaScript, React, and Node.js skills.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0a12",
+  "theme_color": "#ff6b35",
+  "icons": [
+    {
+      "src": "gemini-svg.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
