@@ -14,7 +14,7 @@
  *   explanation — shown after answering (supports `code`)
  */
 
-const quizQuestions = [
+export const quizQuestions = [
   /* ====================================================================
      JAVASCRIPT - EASY (10 questions)
      Topics: Variables, Data Types, Arrays, DOM, ES6, Promises, Loops
